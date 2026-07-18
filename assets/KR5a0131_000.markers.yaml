@@ -530,9 +530,10 @@ markers:
   - {type: variant, offset: 726, length: 5, content: 胎息經註終, YP-C: ''}
   - {type: substitution, offset: 729, original: 註, replacement: 注, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16785}}
   - {type: punctuation, offset: 730, content: (, id: KR5a0131_krp_000-bkkpn1}
+  - {type: voice, offset: 730, length: 1, name: note, id: n1}
   - {type: punctuation, offset: 731, content: ), id: KR5a0131_krp_000-bkkpn2}
   - {type: 'kr:newline', offset: 731, content: '
 
       ', id: KR5a0131_krp_000-bkkkrnewl65}
   back: []
-hash: sha256:1c950ad8a7cc2e0aa0d7bd4e04ba7d843e10a15ed21841052415164d2bde7b20
+hash: sha256:9ad9cc925cba0087ddce34a06d126d6b77d28b89e1b5492925ead57699ca493e
